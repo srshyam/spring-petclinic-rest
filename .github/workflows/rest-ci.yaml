@@ -47,6 +47,10 @@ jobs:
     name: Build, Push and Update GitOps repo
     needs: [gitleaks, build-test-validate]
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write      # SARIF upload
+      id-token: write 
     steps:
     - name: Checkout Source code
       uses: actions/checkout@v6
