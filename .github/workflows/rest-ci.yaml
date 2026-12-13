@@ -61,7 +61,7 @@ jobs:
         cache-to: type=gha,mode=max
 
     - name: Trivy Image Scan
-      uses: srshyam/shared-workflows/actions/trivy-image-scan@v1
+      uses: srshyam/shared-workflows/.github/actions/trivy-image-scan@v1
       with:
         image-ref: ${{ env.IMAGE_NAME }}:${{ github.sha }}
         sarif-category: trivy-image-rest
