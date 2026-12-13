@@ -49,6 +49,8 @@
         <sonar.organization>spring-petclinic-rest</sonar.organization>
         <sonar.host.url>https://sonarcloud.io</sonar.host.url>
 
+        <tomcat.version>11.0.30</tomcat.version>
+
     </properties>
 
     <dependencies>
